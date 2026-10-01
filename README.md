@@ -13,5 +13,3 @@ Going forward, all my projects will be hosted and maintained on Disroot:
 * **New Profile & Repositories:** [git.disroot.org/Vextoly](https://git.disroot.org/Vextoly)
 
 See you on Disroot!
-
-[![Please don't upload to GitHub](https://nogithub.codeberg.page/badge.svg)](https://nogithub.codeberg.page)
